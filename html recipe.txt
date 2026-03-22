@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- This section contains information for the browser (not visible on the page) -->
+    <meta charset="UTF-8"> <!-- Sets character encoding -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Makes page responsive -->
+    <title>Chocolate Cake Recipe</title> <!-- Title shown in browser tab -->
+</head>
+
+<body>
+
+    <!-- ===== HEADER SECTION ===== -->
+    <!-- This contains the main title and introduction -->
+    <header>
+        <h1>Chocolate Cake</h1> <!-- Main heading of the page -->
+        <p>A rich, moist, and delicious chocolate cake recipe.</p> <!-- Description -->
+    </header>
+
+    <!-- ===== MAIN CONTENT ===== -->
+    <!-- All important page content goes inside <main> -->
+    <main>
+
+        <!-- ===== RECIPE INFORMATION ===== -->
+        <!-- General details about the recipe -->
+        <section>
+            <h2>Recipe Information</h2> <!-- Section heading -->
+            <p><strong>Preparation Time:</strong> 15 minutes</p>
+            <p><strong>Cooking Time:</strong> 30 minutes</p>
+            <p><strong>Servings:</strong> 4 people</p>
+        </section>
+
+        <!-- ===== INGREDIENTS SECTION ===== -->
+        <!-- Use an unordered list because order does not matter -->
+        <section>
+            <h2>Ingredients</h2>
+            <ul>
+                <li>200g plain flour</li>
+                <li>100g sugar</li>
+                <li>2 eggs</li>
+                <li>100g butter</li>
+                <li>50g cocoa powder</li>
+            </ul>
+        </section>
+
+        <!-- ===== INSTRUCTIONS SECTION ===== -->
+        <!-- Use an ordered list because steps must be followed in order -->
+        <section>
+            <h2>Instructions</h2>
+            <ol>
+                <li>Preheat the oven to 180°C.</li>
+                <li>Mix all the dry ingredients together in a bowl.</li>
+                <li>Add eggs and melted butter, then mix well.</li>
+                <li>Pour the mixture into a baking tin.</li>
+                <li>Bake for 30 minutes.</li>
+                <li>Let it cool before serving.</li>
+            </ol>
+        </section>
+
+        <!-- ===== IMAGE SECTION ===== -->
+        <!-- Displays an image of the final dish -->
+        <section>
+            <h2>Finished Dish</h2>
+            <img src="cake.jpg" alt="A freshly baked chocolate cake">
+        </section>
+
+    </main>
+
+    <!-- ===== FOOTER SECTION ===== -->
+    <!-- Contains copyright or author info -->
+    <footer>
+        <p>&copy; 2026 Recipe by Student</p>
+    </footer>
+
+</body>
+</html>
